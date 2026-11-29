@@ -2,7 +2,7 @@ const About = () => {
   return (
     <div>
       <h1>Yousuf</h1>
-      <h2>66J1234</h2>
+      <h2>66s23</h2>
     </div>
   );
 };
