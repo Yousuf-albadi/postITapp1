@@ -9,7 +9,7 @@ const initialState = {
   likes: [],
 };
 
-//----thunk for savePost for saving the user post messages
+//----thunk for savePost for saving the user post messagessss
 export const savePost = createAsyncThunk("posts/savePost", async (postData) => {
   try {
     const response = await axios.post(`${ENV.SERVER_URL}/savePost`, {

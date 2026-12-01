@@ -58,7 +58,7 @@ export const login = createAsyncThunk("users/login", async (userData) => {
 //thunk for logout
 export const logout = createAsyncThunk("/users/logout", async () => {
   try {
-    // Send a request to your server to log the user out
+    // Send a request to your server to log the user outyyyy
     //const response = await axios.post("http://localhost:3001/logout");
     const response = await axios.post(`${ENV.SERVER_URL}/logou`);
   } catch (error) {}
